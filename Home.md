@@ -1,0 +1,1 @@
+Welcome to the hugoye-data wiki! This documentation resource will provide further information for various aspects of the digital edition of Hugoye: Journal of Syriac Studies (hugoye.bethmardutho.org).
