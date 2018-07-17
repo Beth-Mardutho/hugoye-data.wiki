@@ -1,0 +1,1 @@
+All articles submitted to _Hugoye_ are subject to double-blind peer review. Submitted articles are sent to three reviewers, and the editors collect all the feedback and return it to the submitter in a timely fashion. We ask reviewers to return their reviews in 6-8 weeks, though sometimes extensions must be granted beyond this time frame.
